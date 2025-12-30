@@ -33,12 +33,12 @@ export function Footer() {
             className="flex items-center gap-4"
           >
             <a
-              href="mailto:team.automatalabs@gmail.com"
+              href="mailto:contact@automatalabs.in"
               className="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-cyan-500/50 text-slate-300 hover:text-cyan-400 transition-all duration-300 group"
               aria-label="Email us"
             >
               <Mail className="w-5 h-5 group-hover:scale-110 transition-transform" />
-              <span className="text-sm">team.automatalabs@gmail.com</span>
+              <span className="text-sm">contact@automatalabs.in</span>
             </a>
             <a
               href="https://www.instagram.com/automata.promos/"

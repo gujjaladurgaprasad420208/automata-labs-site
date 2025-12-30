@@ -99,7 +99,7 @@ export function Hero() {
               size="lg"
               variant="outline"
               className="border-slate-700 hover:bg-slate-800/50 hover:border-cyan-500/50"
-              onClick={() => window.location.href = 'mailto:team.automatalabs@gmail.com'}
+              onClick={() => window.location.href = 'mailto:contact@automatalabs.in'}
             >
               Contact Us
             </Button>
